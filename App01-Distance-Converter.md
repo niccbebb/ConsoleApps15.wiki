@@ -93,4 +93,4 @@ For the advanced features there should be 6 unit tests and the screen shot below
 2. Include 3 more units of length.
 3. Create a Mobile Phone App version of the distance converter.
 4. I should of used the Console Helper.
-5. Improvement, Extension or limitation
+5. Would of been good to try the advance features and do the 6 unit tests.
