@@ -89,8 +89,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+1. An improvement would be to output an error message when an invalid unit choice is entered.
+2. Include 3 more units of length.
+3. Create a Mobile Phone App version of the distance converter
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
