@@ -53,6 +53,8 @@ One Sample Conversion with valid data
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+
+![Screen Shot](https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/Image%2007-03-2022%20at%2004.45.jpg)
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
