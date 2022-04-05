@@ -25,8 +25,7 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 ![Use Case Diagram]
 (https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/04UseCaseDiagram.jpg)
-### UML: Class Diagram (14 marks)
-![Class Diagram](https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/04ClassDiagram.jpg)
+### UML: Class Diagram (14 marks)![Class Diagram](https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/04ClassDiagram.jpg)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
