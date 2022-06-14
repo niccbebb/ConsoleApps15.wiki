@@ -38,6 +38,7 @@ The application should:
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+(https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/App06/UseCaseDescription.jpg)
 ## Game Class Diagram (20 marks)
 *This must be reverse engineered after coding is completed*
 (https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/App06/GameClassDiagram.jpg)
