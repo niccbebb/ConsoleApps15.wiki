@@ -40,6 +40,7 @@ The application should:
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
 *This must be reverse engineered after coding is completed*
+(https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/App06/GameClassDiagram.jpg)
 ## Game Testing
 ### Screen Shots (20 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
